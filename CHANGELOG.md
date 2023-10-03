@@ -1,3 +1,4 @@
 # Changelog
 
 - 2023-10-03: configure hardhat network
+- 2023-10-03: wire up wallet connect

@@ -3,3 +3,4 @@
 - 2023-10-03: configure hardhat network
 - 2023-10-03: wire up wallet connect
 - 2023-10-04: document deployment steps
+- 2023-10-05: add pinata upload helper

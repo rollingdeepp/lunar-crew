@@ -6,3 +6,4 @@
 - 2023-10-05: add pinata upload helper
 - 2023-10-05: optimize tokenURI loop
 - 2023-10-07: configure hardhat network
+- 2023-10-07: fix royalty calculation

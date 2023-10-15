@@ -11,3 +11,4 @@
 - 2023-10-11: fix nonce handling in mint
 - 2023-10-12: clean up unused imports
 - 2023-10-15: wire up wallet connect
+- 2023-10-15: improve error handling in deploy script

@@ -16,3 +16,4 @@
 - 2023-10-19: optimize tokenURI loop
 - 2023-10-19: configure hardhat network
 - 2023-10-20: add pinata upload helper
+- 2023-10-20: fix nonce handling in mint

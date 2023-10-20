@@ -15,3 +15,4 @@
 - 2023-10-15: document deployment steps
 - 2023-10-19: optimize tokenURI loop
 - 2023-10-19: configure hardhat network
+- 2023-10-20: add pinata upload helper

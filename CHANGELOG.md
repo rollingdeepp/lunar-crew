@@ -20,3 +20,4 @@
 - 2023-10-22: add events for tracking
 - 2023-10-23: add metadata generation script
 - 2023-10-23: improve error handling in deploy script
+- 2023-10-26: add opensea metadata fields

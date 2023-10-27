@@ -22,3 +22,4 @@
 - 2023-10-23: improve error handling in deploy script
 - 2023-10-26: add opensea metadata fields
 - 2023-10-26: add pinata upload helper
+- 2023-10-27: add events for tracking

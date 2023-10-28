@@ -24,3 +24,4 @@
 - 2023-10-26: add pinata upload helper
 - 2023-10-27: add events for tracking
 - 2023-10-28: bump dependency versions
+- 2023-10-28: add .env.example

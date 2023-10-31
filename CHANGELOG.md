@@ -26,3 +26,4 @@
 - 2023-10-28: bump dependency versions
 - 2023-10-28: add .env.example
 - 2023-10-30: fix nonce handling in mint
+- 2023-10-31: optimize tokenURI loop

@@ -28,3 +28,4 @@
 - 2023-10-30: fix nonce handling in mint
 - 2023-10-31: optimize tokenURI loop
 - 2023-10-31: configure hardhat network
+- 2023-11-03: update license headers

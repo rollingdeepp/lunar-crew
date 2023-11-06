@@ -31,3 +31,4 @@
 - 2023-11-03: update license headers
 - 2023-11-05: update README with setup instructions
 - 2023-11-05: add pinata upload helper
+- 2023-11-06: update contract compiler

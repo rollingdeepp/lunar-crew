@@ -35,3 +35,4 @@
 - 2023-11-06: improve error handling in deploy script
 - 2023-11-06: fix nonce handling in mint
 - 2023-11-09: add metadata generation script
+- 2023-11-09: optimize tokenURI loop

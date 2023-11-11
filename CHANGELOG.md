@@ -38,3 +38,4 @@
 - 2023-11-09: optimize tokenURI loop
 - 2023-11-10: add security notes
 - 2023-11-10: add collection config
+- 2023-11-11: document deployment steps

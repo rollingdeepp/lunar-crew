@@ -40,3 +40,4 @@
 - 2023-11-10: add collection config
 - 2023-11-11: document deployment steps
 - 2023-11-14: add opensea metadata fields
+- 2023-11-14: wire up wallet connect

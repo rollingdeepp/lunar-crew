@@ -42,3 +42,4 @@
 - 2023-11-14: add opensea metadata fields
 - 2023-11-14: wire up wallet connect
 - 2023-11-15: add events for tracking
+- 2023-11-18: refactor contract for gas efficiency

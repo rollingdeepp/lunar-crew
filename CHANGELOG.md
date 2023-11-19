@@ -44,3 +44,4 @@
 - 2023-11-15: add events for tracking
 - 2023-11-18: refactor contract for gas efficiency
 - 2023-11-19: tweak gas limits in config
+- 2023-11-19: refactor contract for gas efficiency

@@ -46,3 +46,4 @@
 - 2023-11-19: tweak gas limits in config
 - 2023-11-19: refactor contract for gas efficiency
 - 2023-11-29: bump dependency versions
+- 2023-11-29: add batch mint support

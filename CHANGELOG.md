@@ -48,3 +48,4 @@
 - 2023-11-29: bump dependency versions
 - 2023-11-29: add batch mint support
 - 2023-12-01: fix nonce handling in mint
+- 2023-12-01: fix nonce handling in mint

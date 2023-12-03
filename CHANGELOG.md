@@ -50,3 +50,4 @@
 - 2023-12-01: fix nonce handling in mint
 - 2023-12-01: fix nonce handling in mint
 - 2023-12-03: fix royalty calculation
+- 2023-12-03: update contract compiler

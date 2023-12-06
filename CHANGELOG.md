@@ -52,3 +52,4 @@
 - 2023-12-03: fix royalty calculation
 - 2023-12-03: update contract compiler
 - 2023-12-06: update contract compiler
+- 2023-12-06: add CI workflow

@@ -55,3 +55,4 @@
 - 2023-12-06: add CI workflow
 - 2023-12-07: add frontend skeleton
 - 2023-12-09: add pinata upload helper
+- 2023-12-10: bump dependency versions

@@ -58,3 +58,4 @@
 - 2023-12-10: bump dependency versions
 - 2023-12-10: fix royalty calculation
 - 2023-12-10: clean up unused imports
+- 2023-12-13: add tests for the allowlist

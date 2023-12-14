@@ -59,3 +59,4 @@
 - 2023-12-10: fix royalty calculation
 - 2023-12-10: clean up unused imports
 - 2023-12-13: add tests for the allowlist
+- 2023-12-14: add security notes
